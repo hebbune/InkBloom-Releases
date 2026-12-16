@@ -1,0 +1,32 @@
+[
+    {
+        "Author":  "InkBloom contributors",
+        "Name":  "InkBloom",
+        "InternalName":  "InkBloom",
+        "AssemblyVersion":  "0.1.57.1",
+        "Description":  "Local tattoo extraction and cleanup, editable layers, tanline and face studios, and native-resolution PNG/PMP export.",
+        "Punchline":  "Turn baked ink into editable overlays.",
+        "RepoUrl":  "https://github.com/hebbune/InkBloom-Releases",
+        "ApplicableVersion":  "any",
+        "DalamudApiLevel":  15,
+        "Tags":  [
+                     "texture",
+                     "tattoo",
+                     "editor",
+                     "utility"
+                 ],
+        "IconUrl":  "https://raw.githubusercontent.com/hebbune/InkBloom-Releases/main/images/icon.png",
+        "AcceptsFeedback":  false,
+        "Changelog":  "Friend distribution build. Includes the six stabilization audit passes in the 0.1.57.1 release candidate.",
+        "LoadRequiredState":  0,
+        "LoadSync":  false,
+        "CanUnloadAsync":  false,
+        "LoadPriority":  0,
+        "IsHide":  false,
+        "IsTestingExclusive":  false,
+        "DownloadLinkInstall":  "https://raw.githubusercontent.com/hebbune/InkBloom-Releases/main/packages/0.1.57.1/InkBloom.zip",
+        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/hebbune/InkBloom-Releases/main/packages/0.1.57.1/InkBloom.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/hebbune/InkBloom-Releases/main/packages/0.1.57.1/InkBloom.zip",
+        "LastUpdate":  "1797438226"
+    }
+]
