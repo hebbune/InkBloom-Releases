@@ -3,7 +3,7 @@
         "Author":  "InkBloom contributors",
         "Name":  "InkBloom",
         "InternalName":  "InkBloom",
-        "AssemblyVersion":  "0.1.57.6",
+        "AssemblyVersion":  "0.1.58.1",
         "Description":  "Local tattoo extraction and cleanup, editable layers, tanline and face studios, and native-resolution PNG/PMP export.",
         "Punchline":  "Turn baked ink into editable overlays.",
         "RepoUrl":  "https://github.com/hebbune/InkBloom-Releases",
@@ -17,16 +17,16 @@
                  ],
         "IconUrl":  "https://raw.githubusercontent.com/hebbune/InkBloom-Releases/main/images/icon.png",
         "AcceptsFeedback":  false,
-        "Changelog":  "Interactive Guide, previous extraction restoration, adaptive live extraction and native 4K preview.",
+        "Changelog":  "New Texture Resolution studio: 1K, 2K and 4K resizing, four filters, sharpening, side-by-side comparison, PNG and native PMP export.",
         "LoadRequiredState":  0,
         "LoadSync":  false,
         "CanUnloadAsync":  false,
         "LoadPriority":  0,
         "IsHide":  false,
         "IsTestingExclusive":  false,
-        "DownloadLinkInstall":  "https://raw.githubusercontent.com/hebbune/InkBloom-Releases/main/packages/0.1.57.6/InkBloom.zip",
-        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/hebbune/InkBloom-Releases/main/packages/0.1.57.6/InkBloom.zip",
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/hebbune/InkBloom-Releases/main/packages/0.1.57.6/InkBloom.zip",
-        "LastUpdate":  "1797441499"
+        "DownloadLinkInstall":  "https://raw.githubusercontent.com/hebbune/InkBloom-Releases/main/packages/0.1.58.1/InkBloom.zip",
+        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/hebbune/InkBloom-Releases/main/packages/0.1.58.1/InkBloom.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/hebbune/InkBloom-Releases/main/packages/0.1.58.1/InkBloom.zip",
+        "LastUpdate":  "1797444258"
     }
 ]
